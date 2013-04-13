@@ -16,6 +16,16 @@
 * Creator : ?
 * Owner/Maintainer : ?
 
+### Arial Unicode
+* Font Name : Arial Unicode (એરિઅલ યુનીકોડ)
+* Family Name : Arial
+* Type Foundry : Monotype
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.ascendercorp.com/font/arial-unicode/
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Padma
 * Font Name : Padma (પદ્મા/પદ્મ)
 * Family Name : Padma
