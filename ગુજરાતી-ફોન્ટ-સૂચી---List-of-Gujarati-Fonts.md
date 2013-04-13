@@ -36,6 +36,16 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Ascender Uni Duo
+* Font Name : Ascender Uni Duo (એસ્સેન્ડેર યુની ડ્યુઓ)
+* Family Name : ?
+* Type Foundry : Ascender
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.ascendercorp.com/font/ascender-uni/
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Padma
 * Font Name : Padma (પદ્મા/પદ્મ)
 * Family Name : Padma
