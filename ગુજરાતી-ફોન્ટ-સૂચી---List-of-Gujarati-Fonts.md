@@ -58,6 +58,17 @@
 ### Raghu
 ### Rekha
 ### Lohit
+
+### Shruti
+* Font Name : Shruti (શ્રુતિ)
+* Family Name : ?
+* Type Foundry : Microsoft
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.ascendercorp.com/font/shruti/
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Sakal Bharati
 ### Samyak
 
