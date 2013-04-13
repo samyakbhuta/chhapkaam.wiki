@@ -56,7 +56,16 @@
 * Owner/Maintainer : ?
 
 ### Raghu
+
 ### Rekha
+* Font Name : Rekha (રેખા)
+* Family Name : Rekha
+* Licence Type : GNU GPL
+* Based On : Aakar? 
+* Link : https://github.com/kartikm/fonts-rekha
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Lohit
 
 ### Shruti
