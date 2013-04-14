@@ -87,6 +87,8 @@
 ### Sun-ExtA
 ### Gujarati MT
 ### Gujarati MTS
-
+### Lucida Unicode
+### Free Sans
+### Roman Unicode
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
