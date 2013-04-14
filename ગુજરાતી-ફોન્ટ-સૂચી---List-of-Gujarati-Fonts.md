@@ -81,5 +81,10 @@
 ### Sakal Bharati
 ### Samyak
 
+### Chrysanthi Unicode
+### CN-Arial
+### Code2000
+### Sun-ExtA
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
