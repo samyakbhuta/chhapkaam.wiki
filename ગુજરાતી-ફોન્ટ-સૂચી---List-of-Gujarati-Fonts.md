@@ -80,6 +80,14 @@
 
 ### Sakal Bharati
 ### Samyak
+* Font Name : Samyak (સમ્યક)
+* Family Name : Samyak
+* Licence Type : GNU GPLv3
+* Based On : ?
+* Link : http://sarovar.org/projects/samyak/
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 
 ### Chrysanthi Unicode
 ### CN-Arial
