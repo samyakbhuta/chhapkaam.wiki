@@ -66,7 +66,15 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
-### Lohit
+### Lohit Gujarati
+* Font Name : Lohit Gujarati (લોહિત ગુજરાતી)
+* Family Name : Lohit
+* Type Foundry : Redhat
+* Licence Type : SIL Open Font License 1.1
+* Based On : N/A
+* Link : https://fedorahosted.org/lohit/
+* Creator : Redhat and contributors. Please follow the link.
+* Owner/Maintainer : Contributors. Redhat, Please follow the link.
 
 ### Shruti
 * Font Name : Shruti (શ્રુતિ)
@@ -87,7 +95,6 @@
 * Link : http://sarovar.org/projects/samyak/
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
-
 
 ### Chrysanthi Unicode
 ### CN-Arial
