@@ -127,5 +127,15 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Surat
+* Font Name : Surat (સુરત)
+* Family Name : ?
+* Type Foundry : ?
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.typefacedesign.org/2007/, http://www.typefacedesign.org/resources/A5specimen/2007/DavidBrezina_SkolarSurat_specimen.pdf
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
