@@ -106,5 +106,16 @@
 ### Free Sans
 ### Roman Unicode
 ### STIXNonUnicode
+
+### Virgin Gujarati
+* Font Name : Virgin Gujarati (વર્જિન ગુજરાતી)
+* Family Name : ?
+* Type Foundry : ?
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.behance.net/gallery/Virgin-Gujarati-Custom-Typeface/7170803
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
