@@ -117,5 +117,15 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Mila
+* Font Name : Virgin Gujarati (મિલા)
+* Family Name : ?
+* Type Foundry : ?
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.typefacedesign.org/2012/, http://www.typefacedesign.org/resources/A5specimen/2012/KalapiGajjar_Mila_Specimen.pdf
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
