@@ -137,5 +137,15 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Saguna
+* Font Name : Saguna (સગુણા)
+* Family Name : ?
+* Type Foundry : Indian Type Foundry
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.indiantypefoundry.com/fonts/saguna-gujarati
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
