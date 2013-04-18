@@ -118,7 +118,7 @@
 * Owner/Maintainer : Please follow the link.
 
 ### Mila
-* Font Name : Virgin Gujarati (મીલા)
+* Font Name : Mila (મીલા)
 * Family Name : ?
 * Type Foundry : ?
 * Licence Type : Proprietary - Please follow the link.
