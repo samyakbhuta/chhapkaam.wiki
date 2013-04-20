@@ -147,5 +147,15 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Indolipi
+* Font Name : Indolipi (ઇન્ડોલીપી)
+* Family Name : ?
+* Type Foundry : ?
+* Licence Type : Proprietary Freeware/ - Please follow the link.
+* Based On : ?
+* Link : http://www.aai.uni-hamburg.de/indtib/INDOLIPI/Indolipi.htm,
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
