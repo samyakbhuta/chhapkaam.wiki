@@ -148,7 +148,7 @@
 * Owner/Maintainer : Please follow the link.
 
 ### Indolipi
-* Font Name : Indolipi (ઇન્ડોલીપી)
+* Font Name : Indolipi (ઇન્ડોલીપી) (e-Gujarati OT)
 * Family Name : ?
 * Type Foundry : ?
 * Licence Type : Proprietary Freeware/ - Please follow the link.
