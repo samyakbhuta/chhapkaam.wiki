@@ -56,6 +56,13 @@
 * Owner/Maintainer : ?
 
 ### Raghu
+* Font Name : Raghu (રઘુ)
+* Family Name : ?
+* Licence Type : GNU GPL, See http://www.cdacmumbai.in/projects/indix/RaghuFonts/RVRaghuGujaratiReadme.txt
+* Based On : ?
+* Link : http://www.cdacmumbai.in/projects/indix/n_download.shtml
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
 
 ### Rekha
 * Font Name : Rekha (રેખા)
