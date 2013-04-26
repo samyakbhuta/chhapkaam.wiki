@@ -87,6 +87,14 @@
 * Owner/Maintainer : Please follow the link.
 
 ### Sakal Bharati
+* Font Name : Sakal Bharati (સકલ ભારતી)
+* Family Name : ?
+* Licence Type : Freeware
+* Based On : ?
+* Link : http://tdil-dc.in/index.php?option=com_up-download&task=view-download-tool&view=GET&toolid=805
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Samyak
 * Font Name : Samyak (સમ્યક)
 * Family Name : Samyak
