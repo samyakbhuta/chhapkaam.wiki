@@ -190,6 +190,15 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### NotYetNamed
+* Font Name : NotYetNamed (અનામી)
+* Family Name : ?
+* Licence Type : Proprietary - Please follow the link.
+* Based On : ?
+* Link : http://www.behance.net/gallery/Gujarati-Font-Design/3528451
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
