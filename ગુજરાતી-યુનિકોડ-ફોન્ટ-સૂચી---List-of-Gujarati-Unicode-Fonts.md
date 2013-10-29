@@ -172,5 +172,14 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Ek
+* Font Name : Ek (એક)
+* Family Name : Ek
+* Licence Type : http://creativecommons.org/licenses/by-nc/3.0/
+* Based On : 
+* Link : http://www.behance.net/gallery/Ek-Type-is-a-collective-of-type-designers-from-India/10816677
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ---
 **Disclaimer** : This information is collected over internet and might not be correct in all senses. We ask you to bring to our notice any discrepancies you may find here. 
