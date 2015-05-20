@@ -46,6 +46,16 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Ekatra
+* Font Name : Ekatra (એકત્રા)
+* Family Name : 
+* Type Foundry : 
+* Licence Type : Open Font License
+* Based On : Krishna & Apu
+* Link : http://www.ekatrafoundation.org/wp-content/uploads/fonts/Ekatrafonts.zip
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Padma
 * Font Name : Padma (પદ્મા/પદ્મ)
 * Family Name : Padma
