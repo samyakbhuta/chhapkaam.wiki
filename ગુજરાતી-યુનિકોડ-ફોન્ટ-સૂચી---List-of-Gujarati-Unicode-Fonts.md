@@ -56,6 +56,16 @@
 * Creator : Please follow the link.
 * Owner/Maintainer : Please follow the link.
 
+### Decorative Family 
+* Font Names : AMDAVAD, BHUJ, BHAVNAGAR, RAJKOT, SURAT, VADODARA, VIJAYA
+* Family Name : EKATRA
+* Type Foundry : 
+* Licence Type : Open Font License
+* Based On : Krishna, EKATRA & Apu
+* Link : https://github.com/mashru/Gujarati-fonts
+* Creator : Please follow the link.
+* Owner/Maintainer : Please follow the link.
+
 ### Padma
 * Font Name : Padma (પદ્મા/પદ્મ)
 * Family Name : Padma
